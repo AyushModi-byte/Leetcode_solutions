@@ -75,4 +75,12 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+## Array
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/1046-last-stone-weight) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
