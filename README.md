@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0242-valid-anagram) |
 ## Linked List
@@ -40,6 +41,7 @@
 | [0011-container-with-most-water](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0148-sort-list) |
@@ -87,6 +89,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [1046-last-stone-weight](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/1046-last-stone-weight) |
@@ -102,4 +105,12 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0011-container-with-most-water) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
