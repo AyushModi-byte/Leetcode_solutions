@@ -72,6 +72,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0198-house-robber](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0516-longest-palindromic-subsequence](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Tree
@@ -93,6 +94,7 @@
 | [0015-3sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0198-house-robber](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0283-move-zeroes](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1046-last-stone-weight](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/1046-last-stone-weight) |
