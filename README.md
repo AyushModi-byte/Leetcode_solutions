@@ -70,6 +70,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0516-longest-palindromic-subsequence) |
 ## Tree
@@ -113,4 +114,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
