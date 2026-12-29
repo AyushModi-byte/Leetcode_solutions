@@ -18,6 +18,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
@@ -25,6 +26,7 @@
 | [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
@@ -101,6 +103,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0213-house-robber-ii) |
+| [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1046-last-stone-weight](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/1046-last-stone-weight) |
@@ -112,6 +115,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 ## Greedy
 |  |
 | ------- |
@@ -128,6 +132,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
+| [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 ## Memoization
 |  |
 | ------- |
@@ -137,4 +142,5 @@
 | ------- |
 | [0136-single-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
