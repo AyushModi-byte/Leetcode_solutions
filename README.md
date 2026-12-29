@@ -96,6 +96,7 @@
 | [0011-container-with-most-water](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0075-sort-colors) |
+| [0136-single-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0213-house-robber-ii) |
@@ -130,4 +131,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
