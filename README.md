@@ -74,6 +74,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0091-decode-ways) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -131,6 +132,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 ## Memoization
@@ -143,4 +145,8 @@
 | [0136-single-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
