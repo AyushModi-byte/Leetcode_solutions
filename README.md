@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0091-decode-ways](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0242-valid-anagram) |
@@ -16,6 +17,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
@@ -159,5 +161,6 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
