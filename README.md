@@ -108,6 +108,7 @@
 | [0213-house-robber-ii](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0283-move-zeroes) |
+| [0643-maximum-average-subarray-i](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0746-min-cost-climbing-stairs](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1046-last-stone-weight](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/1046-last-stone-weight) |
 ## Heap (Priority Queue)
@@ -155,4 +156,8 @@
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0063-unique-paths-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/AyushModi-byte/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
